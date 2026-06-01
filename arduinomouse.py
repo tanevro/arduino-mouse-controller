@@ -22,7 +22,8 @@ def arduino_map(x, in_min, in_max, out_min, out_max):
 def helper_map(x):
 	return arduino_map(x,0,1023,-30,30)
 
-
+####### !!!
+## edit the port to match your arduino port
 arduino = serial.Serial(port='/dev/cu.usbserial-210', baudrate=115200, timeout=.01)
 
 dragging = False
